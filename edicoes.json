@@ -240,6 +240,30 @@
       },
       "tipo": "odd_saida",
       "odd_saida": 2
+    },
+    {
+      "id": "a74c9026-7fed-44d9-beb3-86e4a09e613a",
+      "ts": "2026-12-13T15:39:32.835Z",
+      "entrada_id": 574,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "HNK Hajduk Split vs HNK Rijeka",
+        "sinal": "lay_zebra"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 4.9
+    },
+    {
+      "id": "6115a158-fb77-48d7-bf93-cf80552bd942",
+      "ts": "2026-12-13T15:39:42.875Z",
+      "entrada_id": 574,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "HNK Hajduk Split vs HNK Rijeka",
+        "sinal": "lay_zebra"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 5.1
     }
   ]
 }
