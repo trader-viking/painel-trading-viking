@@ -360,6 +360,18 @@
       },
       "tipo": "odd_saida",
       "odd_saida": 1000
+    },
+    {
+      "id": "b806d6b6-94b6-4601-a224-28b97721c40a",
+      "ts": "2026-12-13T19:08:46.910Z",
+      "entrada_id": 580,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "FC Lugano vs FC Thun",
+        "sinal": "back_2x2"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 20
     }
   ]
 }
