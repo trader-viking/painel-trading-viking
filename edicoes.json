@@ -204,6 +204,18 @@
       },
       "tipo": "odd_entrada",
       "odd_entrada": 2
+    },
+    {
+      "id": "75e64787-8b6e-4890-a635-3f47f3144104",
+      "ts": "2026-12-13T15:38:15.477Z",
+      "entrada_id": 576,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "FC Groningen vs Feyenoord",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 2
     }
   ]
 }
