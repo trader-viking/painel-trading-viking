@@ -566,6 +566,54 @@
       },
       "tipo": "odd_saida",
       "odd_saida": 5
+    },
+    {
+      "id": "697b420a-eea9-4ad8-ac4a-148ab5560b4d",
+      "ts": "2026-12-13T19:12:44.538Z",
+      "entrada_id": 587,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "US Avellino 1912 vs Empoli",
+        "sinal": "lay_empate"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 6
+    },
+    {
+      "id": "6323ef4e-6d65-4560-88b6-f645dc690b77",
+      "ts": "2026-12-13T19:13:09.411Z",
+      "entrada_id": 585,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Club Brugge KV vs KVC Westerlo",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.6
+    },
+    {
+      "id": "e59a5f1b-6660-4fee-81ca-19d5fbee0903",
+      "ts": "2026-12-13T19:13:14.758Z",
+      "entrada_id": 583,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "MTK Budapest vs Debreceni VSC",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.8
+    },
+    {
+      "id": "64d524d5-1ecf-4c35-9403-829f12474821",
+      "ts": "2026-12-13T19:13:36.989Z",
+      "entrada_id": 591,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "NK Osijek vs NK Varaždin",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 1000
     }
   ]
 }
