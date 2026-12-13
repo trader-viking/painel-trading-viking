@@ -408,6 +408,54 @@
       },
       "tipo": "odd_saida",
       "odd_saida": 2
+    },
+    {
+      "id": "f0438101-21f7-4503-9012-04169479a0d0",
+      "ts": "2026-12-13T19:10:21.539Z",
+      "entrada_id": 591,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "NK Osijek vs NK Varaždin",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.8
+    },
+    {
+      "id": "d5dc8de7-2071-42a3-ad83-c47c3c4480d8",
+      "ts": "2026-12-13T19:10:32.653Z",
+      "entrada_id": 591,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "NK Osijek vs NK Varaždin",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "saida_manual",
+      "odd_saida": null
+    },
+    {
+      "id": "773260cf-29fa-45b4-860a-b16d959d29b9",
+      "ts": "2026-12-13T19:10:34.701Z",
+      "entrada_id": 591,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "NK Osijek vs NK Varaždin",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "saida_manual",
+      "odd_saida": null
+    },
+    {
+      "id": "8d7968a3-8215-4bd7-8842-e58d7498580b",
+      "ts": "2026-12-13T19:10:38.037Z",
+      "entrada_id": 591,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "NK Osijek vs NK Varaždin",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "saida_manual",
+      "odd_saida": null
     }
   ]
 }
