@@ -324,6 +324,42 @@
       },
       "tipo": "odd_entrada",
       "odd_entrada": 2
+    },
+    {
+      "id": "59377ec6-44bc-44c1-b718-f3c9085a6074",
+      "ts": "2026-12-13T19:05:33.214Z",
+      "entrada_id": 584,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "FC Voluntari vs FC Dinamo București",
+        "sinal": "back_2x2"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 15
+    },
+    {
+      "id": "30a0ec7e-a893-4536-9b8b-bce9eb4acd7d",
+      "ts": "2026-12-13T19:05:37.043Z",
+      "entrada_id": 584,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "FC Voluntari vs FC Dinamo București",
+        "sinal": "back_2x2"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 1.1
+    },
+    {
+      "id": "0613a157-a53c-4610-8b03-60d23597b4bb",
+      "ts": "2026-12-13T19:06:02.703Z",
+      "entrada_id": 584,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "FC Voluntari vs FC Dinamo București",
+        "sinal": "back_2x2"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 1000
     }
   ]
 }
