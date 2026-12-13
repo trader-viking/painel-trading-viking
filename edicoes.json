@@ -264,6 +264,18 @@
       },
       "tipo": "odd_saida",
       "odd_saida": 5.1
+    },
+    {
+      "id": "9db27314-60db-40fc-b16c-83945e6f2cac",
+      "ts": "2026-12-13T16:48:44.437Z",
+      "entrada_id": 581,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "1. FSV Mainz 05 vs SC Freiburg",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 2
     }
   ]
 }
