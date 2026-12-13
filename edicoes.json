@@ -276,6 +276,42 @@
       },
       "tipo": "odd_entrada",
       "odd_entrada": 2
+    },
+    {
+      "id": "48b6c617-0d9c-4487-86c1-fddf8b37f1a0",
+      "ts": "2026-12-13T16:48:55.550Z",
+      "entrada_id": 578,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Inter vs Torino",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.6
+    },
+    {
+      "id": "762019b3-6d8c-4d16-b03d-9ac93ccd3922",
+      "ts": "2026-12-13T16:49:02.092Z",
+      "entrada_id": 577,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Arsenal vs Bournemouth",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": null
+    },
+    {
+      "id": "4fa1b815-0fe5-4472-8dce-dbf218756997",
+      "ts": "2026-12-13T16:49:07.674Z",
+      "entrada_id": 577,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Arsenal vs Bournemouth",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.65
     }
   ]
 }
