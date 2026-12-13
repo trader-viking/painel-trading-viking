@@ -614,6 +614,18 @@
       },
       "tipo": "odd_saida",
       "odd_saida": 1000
+    },
+    {
+      "id": "455be0b2-6c4b-4d1f-bd13-aedd44a8e3c9",
+      "ts": "2026-12-13T19:15:01.940Z",
+      "entrada_id": 558,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Bandırmaspor vs Kayserispor",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 1.01
     }
   ]
 }
