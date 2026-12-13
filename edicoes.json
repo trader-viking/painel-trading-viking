@@ -312,6 +312,18 @@
       },
       "tipo": "odd_entrada",
       "odd_entrada": 1.65
+    },
+    {
+      "id": "ce6be504-261b-490f-9a95-b99359401a1e",
+      "ts": "2026-12-13T19:05:19.552Z",
+      "entrada_id": 586,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "APS Atromitos Athinon vs Olympiacos FC",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 2
     }
   ]
 }
