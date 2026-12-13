@@ -372,6 +372,42 @@
       },
       "tipo": "odd_entrada",
       "odd_entrada": 20
+    },
+    {
+      "id": "c44fc9a4-969f-4653-979f-9cd94a85645a",
+      "ts": "2026-12-13T19:08:52.370Z",
+      "entrada_id": 580,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "FC Lugano vs FC Thun",
+        "sinal": "back_2x2"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 8
+    },
+    {
+      "id": "e255409c-99d6-4e16-98b4-8f04e2def95b",
+      "ts": "2026-12-13T19:09:07.618Z",
+      "entrada_id": 580,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "FC Lugano vs FC Thun",
+        "sinal": "back_2x2"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 5
+    },
+    {
+      "id": "a726654f-0380-4341-8b5e-2b5ad9f0927b",
+      "ts": "2026-12-13T19:09:29.965Z",
+      "entrada_id": 587,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "US Avellino 1912 vs Empoli",
+        "sinal": "lay_empate"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 2
     }
   ]
 }
