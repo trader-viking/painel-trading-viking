@@ -1,0 +1,209 @@
+{
+  "versao": 1,
+  "edicoes": [
+    {
+      "id": "d8545db8-c724-4e82-8300-fb1ba449c346",
+      "ts": "2026-12-13T13:30:42.279Z",
+      "entrada_id": 556,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Western Sydney Wanderers vs Wellington Phoenix",
+        "sinal": "lay_zebra"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 1.4
+    },
+    {
+      "id": "96fe8507-053f-490f-9c5e-8231c0a12782",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 557,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Mumbai City FC vs East Bengal FC",
+        "sinal": "gol_ht"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.5
+    },
+    {
+      "id": "baf57bf3-9149-48b2-9151-b537b756bcb0",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 558,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Bandırmaspor vs Kayserispor",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.6
+    },
+    {
+      "id": "cf157b5c-0a27-48ad-bf15-aad24a1baf5b",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 558,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Bandırmaspor vs Kayserispor",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 1.6
+    },
+    {
+      "id": "a3fd8632-3fbd-451d-8f34-cbd927c2cd45",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 559,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Kocaelispor vs Gençlerbirliği",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 2
+    },
+    {
+      "id": "a9c07c39-bd20-489d-91d1-4207baf0f473",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 560,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "SK Sigma Olomouc vs 1. FC Slovácko",
+        "sinal": "back_favorito"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 3.9
+    },
+    {
+      "id": "fef30ed8-bdcc-47db-b000-9e0796fb398d",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 561,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "SK Sigma Olomouc vs 1. FC Slovácko",
+        "sinal": "gol_ht"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.5
+    },
+    {
+      "id": "d18b57af-4116-471b-ac5f-bc074a8cdd19",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 562,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Borneo FC Samarinda vs Persebaya Surabaya",
+        "sinal": "lay_zebra"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 6
+    },
+    {
+      "id": "63f2d2dc-2f16-4a43-a5b2-46acfc04cd25",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 563,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Brunei DPMM FC vs Melaka FC",
+        "sinal": "gol_ht"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.5
+    },
+    {
+      "id": "9f2073d1-df65-4ba8-8200-339b88dfa116",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 564,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "SC Farense vs Amarante FC",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.7
+    },
+    {
+      "id": "4eecbec5-a6bd-461b-8d11-4cda87abe821",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 565,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Brunei DPMM FC vs Melaka FC",
+        "sinal": "back_favorito"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 1.04
+    },
+    {
+      "id": "96317c6d-46d6-412e-9162-4dd9774d3c2b",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 566,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Zalaegerszegi TE vs Kispest Honvéd FC",
+        "sinal": "lay_empate"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 5.5
+    },
+    {
+      "id": "c7465ca4-a37c-4801-b669-28fd10298fcc",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 567,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "SpVgg Greuther Fürth vs VfL Wolfsburg",
+        "sinal": "gol_ht"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.2
+    },
+    {
+      "id": "3f2a5ba0-0230-4db5-8b92-a36cffeb5d2c",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 567,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "SpVgg Greuther Fürth vs VfL Wolfsburg",
+        "sinal": "gol_ht"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 1.2
+    },
+    {
+      "id": "2c0e8b59-2b01-46dd-b34a-76905b09e5bc",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 568,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "SpVgg Greuther Fürth vs VfL Wolfsburg",
+        "sinal": "back_2x2"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 13
+    },
+    {
+      "id": "df3bd68b-6dd3-434d-9145-1aad2d56eeae",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 568,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "SpVgg Greuther Fürth vs VfL Wolfsburg",
+        "sinal": "back_2x2"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 13
+    },
+    {
+      "id": "346b189c-185c-4e44-a3d2-8382389d4a4b",
+      "ts": "2026-12-13T13:30:42.280Z",
+      "entrada_id": 572,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Lazio vs AS Roma",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 2
+    }
+  ]
+}
