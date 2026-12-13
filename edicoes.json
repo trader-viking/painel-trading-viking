@@ -456,6 +456,116 @@
       },
       "tipo": "saida_manual",
       "odd_saida": null
+    },
+    {
+      "id": "f50a18a9-d64b-48ad-9a52-e268d61f85fc",
+      "ts": "2026-12-13T19:11:16.002Z",
+      "entrada_id": 583,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "MTK Budapest vs Debreceni VSC",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "fechamento_manual",
+      "resultado": "RED",
+      "placar_final": null,
+      "odd_saida": null
+    },
+    {
+      "id": "84ef15bc-57ff-4fc4-8994-968a1f662514",
+      "ts": "2026-12-13T19:11:17.018Z",
+      "entrada_id": 583,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "MTK Budapest vs Debreceni VSC",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "fechamento_manual",
+      "resultado": "RED",
+      "placar_final": null,
+      "odd_saida": null
+    },
+    {
+      "id": "9f6a6df3-9352-4a60-bb17-9634392d1166",
+      "ts": "2026-12-13T19:11:27.043Z",
+      "entrada_id": 583,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "MTK Budapest vs Debreceni VSC",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "fechamento_manual",
+      "resultado": "RED",
+      "placar_final": "1x2",
+      "odd_saida": null
+    },
+    {
+      "id": "33357d05-5912-4144-9c20-1de20c36c9df",
+      "ts": "2026-12-13T19:11:34.548Z",
+      "entrada_id": 583,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "MTK Budapest vs Debreceni VSC",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "fechamento_manual",
+      "resultado": "GREEN",
+      "placar_final": "1x2",
+      "odd_saida": 1000
+    },
+    {
+      "id": "66eea281-1a65-4ce7-8c41-0f25b4c8e196",
+      "ts": "2026-12-13T19:11:35.161Z",
+      "entrada_id": 583,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "MTK Budapest vs Debreceni VSC",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "fechamento_manual",
+      "resultado": "RED",
+      "placar_final": "1x2",
+      "odd_saida": 1000
+    },
+    {
+      "id": "635164be-4074-4795-a498-b038573e27db",
+      "ts": "2026-12-13T19:11:38.256Z",
+      "entrada_id": 583,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "MTK Budapest vs Debreceni VSC",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "fechamento_manual",
+      "resultado": "RED",
+      "placar_final": "1x2",
+      "odd_saida": 1000
+    },
+    {
+      "id": "a3e9c9e1-9e92-4c8d-80f7-97193b331b0a",
+      "ts": "2026-12-13T19:12:06.012Z",
+      "entrada_id": 585,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "Club Brugge KV vs KVC Westerlo",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "fechamento_manual",
+      "resultado": "RED",
+      "placar_final": "2x1",
+      "odd_saida": 1000
+    },
+    {
+      "id": "b8f0005c-43c7-4487-90ba-459ce6c75681",
+      "ts": "2026-12-13T19:12:37.778Z",
+      "entrada_id": 587,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "US Avellino 1912 vs Empoli",
+        "sinal": "lay_empate"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 5
     }
   ]
 }
