@@ -216,6 +216,30 @@
       },
       "tipo": "odd_entrada",
       "odd_entrada": 2
+    },
+    {
+      "id": "d5e1b398-d15a-4387-b864-7013a6493721",
+      "ts": "2026-12-13T15:38:21.928Z",
+      "entrada_id": 573,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "VfL Bochum 1848 vs 1. FC Heidenheim",
+        "sinal": "over_limite_70"
+      },
+      "tipo": "odd_entrada",
+      "odd_entrada": 1.6
+    },
+    {
+      "id": "35259cff-4ce8-4e03-8422-fd303923d74a",
+      "ts": "2026-12-13T15:39:24.836Z",
+      "entrada_id": 574,
+      "fingerprint": {
+        "dia_operacional": "2026-12-13",
+        "jogo": "HNK Hajduk Split vs HNK Rijeka",
+        "sinal": "lay_zebra"
+      },
+      "tipo": "odd_saida",
+      "odd_saida": 2
     }
   ]
 }
